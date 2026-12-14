@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Letter | Sangamithra</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar glass">
+    <a href="index.html" class="logo">Sangamithra</a>
+
+    <div class="nav-links">
+      <a href="letter.html">Letter</a>
+      <a href="cake.html">Cake</a>
+      <a href="final.html">Final</a>
+    </div>
+  </nav>
+
+  <main class="letter-page">
+
+    <section class="envelope reveal" id="envelope">
+      <div class="flap"></div>
+      <div class="env-body">
+        <p>Click to open ❤️</p>
+      </div>
+    </section>
+
+    <section class="letter-paper reveal delay-1" id="letterPaper">
+      <p class="script-text">Dear Sangamithra,</p>
+      <p id="typedLetter"></p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    Made with endless love from your brother ❤️
+  </footer>
+
+  <script>
+    const envelope = document.getElementById("envelope");
+    const letterPaper = document.getElementById("letterPaper");
+    const typedLetter = document.getElementById("typedLetter");
+
+    const message = `Happy Birthday, Sangamithra! 🎂❤️
+
+From childhood until today, we've shared so many moments together. The silly fights, little arguments, endless teasing and those countless memories that I'll always cherish.
+
+Sometimes we fight over the smallest things, sometimes we annoy each other for no reason, but at the end of the day, you're my sister, and that bond is something I'll treasure forever.
+
+I may not say it every day, and I may not always express my feelings, but I want you to know that you mean so much to me. No matter where life takes us, you'll always have a brother who wishes nothing but the best for you.
+
+I hope you achieve every dream you've ever imagined. May your life be filled with happiness, success, good health and countless reasons to smile.
+
+Grow, shine and become everything you've ever wanted to be. And never forget that I'll always be proud to call you my sister.
+
+Once again, Happy Birthday, Sangamithra! 🌸❤️
+
+With lots of love,
+Your Brother 🫂`;
+
+    let typingInterval;
+
+    envelope.addEventListener("click", () => {
+      if (envelope.classList.contains("open")) return;
+
+      envelope.classList.add("open");
+      letterPaper.classList.add("show");
+
+      let i = 0;
+      typedLetter.textContent = "";
+
+      clearInterval(typingInterval);
+
+      typingInterval = setInterval(() => {
+        typedLetter.textContent += message.charAt(i);
+        i++;
+
+        if (i >= message.length) {
+          clearInterval(typingInterval);
+        }
+      }, 35);
+    });
+  </script>
+
+</body>
+</html>

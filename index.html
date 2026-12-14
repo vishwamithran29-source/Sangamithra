@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Happy Birthday Sangamithra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body style="--hero-image: url('assets/kamali.jpg');">
+
+  <div class="cursor-glow"></div>
+  <div class="floating-bg"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar glass">
+    <a href="index.html" class="logo">Sangamithra</a>
+
+    <div class="nav-links">
+      <a href="letter.html">Letter</a>
+      <a href="cake.html">Cake</a>
+      <a href="final.html">Final</a>
+    </div>
+  </nav>
+
+  <!-- Background Music -->
+  <audio id="bg-music" src="assets/main song .mp3" loop></audio>
+
+  <button class="music-btn" id="musicBtn" aria-label="Toggle music">
+    ♫
+  </button>
+
+  <!-- Main Section -->
+  <main class="hero page-section">
+
+    <div class="hero-overlay"></div>
+
+    <section class="hero-content reveal">
+
+      <p class="script-text">
+        a little universe made just for you
+      </p>
+
+      <h1>
+        <span id="preBirthdayTitle">
+          Something<br />
+          Special Awaits
+        </span>
+
+        <span id="birthdayTitle" hidden>
+          Happy Birthday<br />
+          <span>Sangamithra</span>
+        </span>
+      </h1>
+
+      <!-- Before Birthday -->
+      <p class="hero-desc" id="preBirthdayDescription">
+        A little surprise is waiting for you.
+        Come back on your birthday! ✨
+      </p>
+
+      <!-- On Birthday -->
+      <p class="hero-desc" id="birthdayDescription" hidden>
+        Today is wrapped in blush light, tiny stars, warm memories,
+        and all the love you deserve.
+      </p>
+
+      <!-- Buttons remain visible -->
+      <div class="hero-actions">
+
+        <a class="btn primary" href="cake.html">
+          Cut the Cake
+        </a>
+
+        <a class="btn ghost" href="letter.html">
+          Read Letter
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- Countdown -->
+    <aside class="countdown-card glass reveal delay-1">
+
+      <p class="script-text">birthday countdown</p>
+
+      <div class="countdown" id="countdown">
+
+        <div>
+          <strong id="days">00</strong>
+          <span>Days</span>
+        </div>
+
+        <div>
+          <strong id="hours">00</strong>
+          <span>Hours</span>
+        </div>
+
+        <div>
+          <strong id="mins">00</strong>
+          <span>Mins</span>
+        </div>
+
+        <div>
+          <strong id="secs">00</strong>
+          <span>Secs</span>
+        </div>
+
+      </div>
+
+      <p id="birthdayMessage" style="display: none;">
+        🎉 Happy Birthday, Sangamithra! 🎂❤️🌸
+      </p>
+
+    </aside>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    Made for youu 💖
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
